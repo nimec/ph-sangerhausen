@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel - Pizza Haus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 pt-32">
+<div th:replace="~{fragments/header :: navbar}"></div>
+
+<main class="max-w-7xl mx-auto px-8">
+    <h1 class="text-4xl font-black mb-8">Admin Dashboard</h1>
+
+    <section class="bg-white p-8 rounded-3xl shadow-sm mb-12">
+        <h2 class="text-2xl font-bold mb-6">Add New Pizza</h2>
+        <form th:action="@{/admin/add}" th:object="${newPizza}" method="post" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <input type="text" th:field="*{name}" placeholder="Pizza Name" class="rounded-xl border-stone-200" required>
+            <input type="text" th:field="*{category}" placeholder="Category (e.g. Classic)" class="rounded-xl border-stone-200">
+            <input type="number" step="0.01" th:field="*{price}" placeholder="Price (€)" class="rounded-xl border-stone-200" required>
+            <input type="text" th:field="*{imageUrl}" placeholder="Image URL" class="rounded-xl border-stone-200">
+            <textarea th:field="*{description}" placeholder="Ingredients" class="md:col-span-2 rounded-xl border-stone-200"></textarea>
+            <button type="submit" class="bg-primary bg-red-700 text-white font-bold py-3 rounded-xl hover:bg-red-800 transition">Save Pizza</button>
+        </form>
+    </section>
+
+    <section class="bg-white rounded-3xl shadow-sm overflow-hidden">
+        <table class="w-full text-left">
+            <thead class="bg-stone-100 text-stone-600">
+            <tr>
+                <th class="p-4">Name</th>
+                <th class="p-4">Category</th>
+                <th class="p-4">Price</th>
+                <th class="p-4">Actions</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="pizza : ${pizzas}" class="border-t border-stone-100">
+                <td class="p-4 font-bold" th:text="${pizza.name}"></td>
+                <td class="p-4" th:text="${pizza.category}"></td>
+                <td class="p-4" th:text="${pizza.price + ' €'}"></td>
+                <td class="p-4 flex gap-4">
+                    <a th:href="@{/admin/edit/{id}(id=${pizza.id})}" class="text-blue-600 hover:underline">Bearbeiten</a>
+                    <a th:href="@{/admin/delete/{id}(id=${pizza.id})}" class="text-red-600 hover:underline">Löschen</a>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+</body>
+</html>

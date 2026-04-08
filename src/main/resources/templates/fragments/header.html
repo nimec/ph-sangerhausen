@@ -1,0 +1,23 @@
+<nav th:fragment="navbar" class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-7xl rounded-2xl bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl flex justify-between items-center px-8 py-4 z-50 shadow-[0_20px_40px_rgba(27,28,28,0.06)]">
+    <div class="text-2xl font-bold font-headline tracking-tighter text-red-900 dark:text-red-50">Pizza Haus Sangerhausen</div>
+    <div class="hidden md:flex gap-8 items-center">
+        <a href="/"
+           th:classappend="${activePage == 'home' ? 'text-red-800 dark:text-red-400 font-bold border-b-2 border-red-800' : 'text-stone-600 dark:text-stone-400'}"
+           class="pb-1 font-body transition-colors hover:text-red-700">Startseite</a>
+
+        <a href="/menu"
+           th:classappend="${activePage == 'menu' ? 'text-red-800 dark:text-red-400 font-bold border-b-2 border-red-800' : 'text-stone-600 dark:text-stone-400'}"
+           class="pb-1 font-body transition-colors hover:text-red-700">Speisekarte</a>
+
+        <a href="/about"
+           th:classappend="${activePage == 'about' ? 'text-red-800 dark:text-red-400 font-bold border-b-2 border-red-800' : 'text-stone-600 dark:text-stone-400'}"
+           class="pb-1 font-body transition-colors hover:text-red-700">Über uns</a>
+
+        <a href="/contact"
+           th:classappend="${activePage == 'contact' ? 'text-red-800 dark:text-red-400 font-bold border-b-2 border-red-800' : 'text-stone-600 dark:text-stone-400'}"
+           class="pb-1 font-body transition-colors hover:text-red-700">Kontakt</a>
+    </div>
+    <button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl font-headline font-bold scale-95 active:scale-90 transition-transform">
+        Jetzt bestellen
+    </button>
+</nav>

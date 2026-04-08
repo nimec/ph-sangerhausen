@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="de"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;700;800;900&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-container": "#663100",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e9e2d3",
+                        "on-tertiary-container": "#d3ccbd",
+                        "on-secondary-fixed-variant": "#713700",
+                        "inverse-surface": "#303030",
+                        "outline-variant": "#e0bfb9",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#4b463c",
+                        "surface": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#8c716c",
+                        "tertiary-fixed-dim": "#cdc6b8",
+                        "surface-variant": "#e4e2e1",
+                        "primary": "#801206",
+                        "on-secondary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "on-secondary-fixed": "#301400",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#8b1a0d",
+                        "secondary-fixed": "#ffdcc5",
+                        "on-primary-container": "#ffbcb0",
+                        "surface-container": "#f0eded",
+                        "on-tertiary-fixed": "#1e1b13",
+                        "surface-container-high": "#eae7e7",
+                        "primary-fixed-dim": "#ffb4a7",
+                        "on-surface-variant": "#59413d",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#ffb783",
+                        "surface-tint": "#ac3322",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#433f35",
+                        "primary-fixed": "#ffdad4",
+                        "on-primary-fixed": "#400200",
+                        "inverse-primary": "#ffb4a7",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary-container": "#5b564b",
+                        "secondary-container": "#fc8f34",
+                        "surface-container-low": "#f6f3f2",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#944a00",
+                        "surface-container-highest": "#e4e2e1",
+                        "primary-container": "#a12b1b",
+                        "inverse-on-surface": "#f3f0f0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(128, 18, 6, 0.9) 0%, rgba(161, 43, 27, 0.7) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(255, 188, 176, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<div th:replace="~{fragments/header :: navbar}"></div>
+<main>
+    <!-- Hero Section -->
+    <!-- Today's Specials (Bento Grid) -->
+    <section class="py-24 bg-surface pt-32">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="max-w-xl">
+                    <h2 class="font-headline font-black text-4xl md:text-5xl text-primary tracking-tight mb-4">Heutige Angebote</h2>
+                    <p class="text-on-surface-variant font-body text-lg">Täglich frisch zusammengestellt von unseren Meistern mit saisonalen Zutaten vom Markt.</p>
+                </div>
+                <div class="flex gap-2">
+                    <span class="font-label font-bold text-sm tracking-tighter text-on-surface-variant opacity-60">AKTUALISIERT IN 04:22:15</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Featured Special -->
+                <div class="md:col-span-7 group relative overflow-hidden rounded-[2rem] bg-surface-container-low min-h-[450px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="gourmet pizza topped with prosciutto di parma, wild arugula, and shaved parmesan on a rustic wooden peel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9VFigYdoKsRwalSNxEKfGmO9_NL-N0nHL-HU8G6Um6V6iNq-Tu27MR52dwXGUvbJaQtoMLGFgVjH5Ql7i5aapCQuDkFqTtCqnKQqcSl_5JU6Gyks1nbPtR2xDmr3OdI65gZxpJ957K9mYgRzWU6Z-s7CBzZXFX6YFyhhaIE3GwIMu8FBcwrZb9WDpOLEpTN7NnajFKtfqgvxCpVq8gyOKHTjFTaW9qfLXNyccC9W0Qo1o0VFe2HoyLuYVX4tFdFOf_DXQx6tunxo"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 md:p-12">
+                        <span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-xs font-label font-bold mb-4 inline-block">EMPFEHLUNG DES CHEFS</span>
+                        <h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl mb-2">Prosciutto &amp; Feigen-Balsamico</h3>
+                        <p class="text-white/80 font-body max-w-md mb-6">Aufgeschlagener Ricotta, Feigen, 24 Monate gereifter Prosciutto und Honig-Balsamico-Reduktion.</p>
+                        <div class="flex items-center gap-6">
+                            <span class="text-white font-headline font-bold text-2xl">24,00 €</span>
+                            <button class="bg-white text-primary px-6 py-2 rounded-xl font-headline font-bold transition-transform active:scale-95">Zur Bestellung hinzufügen</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Secondary Specials Stack -->
+                <div class="md:col-span-5 flex flex-col gap-6">
+                    <div class="flex-1 bg-surface-container-high rounded-[2rem] p-8 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <h4 class="font-headline font-black text-2xl text-on-surface">The Truffle Hunter</h4>
+                                <span class="text-primary font-headline font-bold text-xl">22 €</span>
+                            </div>
+                            <p class="text-on-surface-variant font-body">Waldpilze, schwarze Trüffelcreme und frischer Schnittlauch.</p>
+                        </div>
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-label font-bold uppercase">Vegetarisch</span>
+                            <button class="material-symbols-outlined text-primary bg-white p-2 rounded-full shadow-sm group-hover:bg-primary group-hover:text-white transition-colors">add</button>
+                        </div>
+                    </div>
+                    <div class="flex-1 bg-primary text-on-primary rounded-[2rem] p-8 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <h4 class="font-headline font-black text-2xl">Calabrian Hot Honey</h4>
+                                <span class="text-primary-fixed font-headline font-bold text-xl">21 €</span>
+                            </div>
+                            <p class="text-on-primary-container font-body">Scharfe Salami, kalabrische Chilis, hausgemachter Mozzarella und fermentierter scharfer Honig.</p>
+                        </div>
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-[10px] font-label font-bold uppercase">Scharf</span>
+                            <button class="material-symbols-outlined text-primary bg-white p-2 rounded-full shadow-sm group-hover:bg-secondary group-hover:text-white transition-colors">add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Customer Favorites -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline font-black text-4xl md:text-5xl text-on-surface tracking-tight mb-4">Kunden-Favoriten</h2>
+                <p class="text-on-surface-variant font-body text-lg">Die Klassiker, die unseren Ruf begründet haben. Handgemacht, feuergeküsst und immer frisch.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Favorite Card 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(27,28,28,0.04)] hover:shadow-xl transition-all duration-300">
+                    <div class="h-64 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="traditional margherita pizza with vibrant red tomato sauce, large fresh mozzarella pearls and green basil leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1E-HRIF74taJ0O0Cd7gXnbp2oLpIvvn2kd8GBDiBkYg2CaqmFSUFVBihI6vAv3MjaDXh4fg6MlsyYt4wHaxIvI6XbnPdwpvQa2Bt1H1wJnNw7cMoBpnDRhVFI9m3sQ01BW7X9u_a462iVmqL7tgD5PO8BI1Dq_97g-rzV9ugHm_zkYcCO1Xs9itfY8e2MrL-q8wgfet8FwP7tq2X7p__d3UoRt4SDP9mZUZSXUrEonKzqjhnocqsOdHY02ZMTHwDzQJf_PlaIy1I"/>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="font-headline font-bold text-2xl">Klassische Margherita</h3>
+                            <div class="flex items-center text-secondary">
+                                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="font-label font-bold text-sm ml-1">4.9</span>
+                            </div>
+                        </div>
+                        <p class="text-on-surface-variant font-body mb-8 line-clamp-2">San-Marzano-Tomaten, Büffelmozzarella, frisches Basilikum und natives Olivenöl extra.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-headline font-black text-2xl text-primary">18 €</span>
+                            <button class="bg-surface-container-highest hover:bg-primary hover:text-white text-on-surface font-label font-bold px-5 py-2 rounded-xl transition-colors">Hinzufügen</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Favorite Card 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(27,28,28,0.04)] hover:shadow-xl transition-all duration-300">
+                    <div class="h-64 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="pepperoni pizza with crispy curled edges and melted cheese on a wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4qNaPKCq7gwvRrNgEU04puoGkpbhsJQFfHmhEGu2s9lcT8ydi5MuDNbQ_K0pCJCpJIsim7GHeQOm4NhGXsL5cn2fSCfZlXrPjarZYOfhphArUDeCJwi37nfznQ3o9sGoQ7FSQSeBVEnCKb1J8ZrVVzpuGczBROn1tLMwWVjrk5LUKeU9lvHlDEhvbMM4NQFehzS28vGXvzlf0MUMrpKR1Rl6RrWKSW7aRrtRH4S8lBgY3PpKv1kNQyVGQjT9dT4qTRZMv2SW3iro"/>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="font-headline font-bold text-2xl">The Brooklyn Red</h3>
+                            <div class="flex items-center text-secondary">
+                                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="font-label font-bold text-sm ml-1">5.0</span>
+                            </div>
+                        </div>
+                        <p class="text-on-surface-variant font-body mb-8 line-clamp-2">Traditionelle Pepperoni-Cups, Pecorino Romano und unsere Haussauce.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-headline font-black text-2xl text-primary">19 €</span>
+                            <button class="bg-surface-container-highest hover:bg-primary hover:text-white text-on-surface font-label font-bold px-5 py-2 rounded-xl transition-colors">Hinzufügen</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Favorite Card 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-[0_20px_40px_rgba(27,28,28,0.04)] hover:shadow-xl transition-all duration-300">
+                    <div class="h-64 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="white pizza with garlic, herbs, and multiple types of artisanal cheese" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbuWEm0nvBDVtnBykSkWHsB7mVfKh-FEa8HMGAoHttXhUcCPKebnn1WWDSG9KHV0fYgj98Cf0xkuhN1OAEAPEAY9ugRLKaqK-qPsIF6sW7le3-7oX1pHv-ZzyCK7gsb5eerkber_KmLZwDc0rRPtyMrtDslUolXU8SV30asoSsR--u6AJSFavu-fzWlvFoCoXD7hAMfDnPk8aRzmUSFJtwJdN8lfaxKLSc9mM1ypTkTCfolKIjrgLR_cRKCrsCyC61hBOcWQ2hFjY"/>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="font-headline font-bold text-2xl">White Garlic Bliss</h3>
+                            <div class="flex items-center text-secondary">
+                                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="font-label font-bold text-sm ml-1">4.8</span>
+                            </div>
+                        </div>
+                        <p class="text-on-surface-variant font-body mb-8 line-clamp-2">Gerösteter Knoblauch, Ricotta, Mozzarella, Rosmarin und ein Hauch Zitronenabrieb.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-headline font-black text-2xl text-primary">20 €</span>
+                            <button class="bg-surface-container-highest hover:bg-primary hover:text-white text-on-surface font-label font-bold px-5 py-2 rounded-xl transition-colors">Hinzufügen</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Artisanal Promise (Quality Section) -->
+    <section class="py-24 bg-surface-container-highest">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 items-center gap-16">
+            <div>
+                <h2 class="font-headline font-black text-4xl md:text-5xl text-primary mb-8 leading-tight">Das Geheimnis sind die <span class="text-secondary">48 Stunden Wartezeit.</span></h2>
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">psychology</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline font-bold text-xl mb-1">Natürliche Sauerteigführung</h4>
+                            <p class="text-on-surface-variant">Wir verwenden einen 10 Jahre alten Sauerteig für mehr Geschmackstiefe und bessere Bekömmlichkeit.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">local_fire_department</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline font-bold text-xl mb-1">480°C Eichenholzfeuer</h4>
+                            <p class="text-on-surface-variant">Die Pizzen backen in nur 90 Sekunden und erhalten so den typischen "Leoparden-Look".</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">eco</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline font-bold text-xl mb-1">Regionale Ernte</h4>
+                            <p class="text-on-surface-variant">Was nicht innerhalb von 80 km Saison hat, kommt nicht auf unsere Karte. Punkt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img class="rounded-[3rem] w-full shadow-2xl" data-alt="professional chef hands stretching pizza dough in a flour-dusted kitchen with warm moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUL21nepP2cNeOnnrXmslABh6IamHdPCaOxo7Xo3KCIVmkXpjza3iFKZFSouaranVV9D7m-_7ML17xw-K4uS4RqqVwi6ykn0zwtZ0ajRz6rnywgkrDBx_1mg7S8zYuTQBx51aqVuaYmROwUfO1J6b2DH0KoC_7rjHl1qMSOxfTSI9X4l9yLZwUlBu6SCQnAdHKRgn5qWLBlBkesUlWGoZhIQTFGx7-A0m46MXBzunAsIiR995Ls1iw5tMaAzvXDDdExJnnKfADZYI"/>
+                <div class="absolute -bottom-6 -left-6 bg-white p-8 rounded-3xl shadow-xl max-w-[200px]">
+                    <span class="block font-headline font-black text-4xl text-secondary">100%</span>
+                    <p class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Bio-Mehl Typ 00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-200 dark:bg-stone-950 flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full mt-auto">
+    <div class="mb-8 md:mb-0">
+        <div class="font-headline font-black text-stone-900 dark:text-stone-100 text-2xl mb-2">Pizza Haus</div>
+        <p class="font-body text-stone-500 text-sm max-w-xs">Hüttenstraße 44, 06526 Sangerhausen<br/>Tel: 03464 572396<br/>© 2024 Pizza Haus Pizzeria.</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-12 mb-8 md:mb-0">
+        <div class="flex flex-col gap-4">
+            <span class="font-be-vietnam-pro text-sm uppercase tracking-widest text-red-800 dark:text-red-500 font-bold">Speisekarte</span>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Rote Basis</a>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Weiße Basis</a>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Dolce</a>
+        </div>
+        <div class="flex flex-col gap-4">
+            <span class="font-be-vietnam-pro text-sm uppercase tracking-widest text-red-800 dark:text-red-500 font-bold">Marke</span>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Unsere Geschichte</a>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Handwerk</a>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-600 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Nachhaltigkeit</a>
+        </div>
+    </div>
+    <div class="flex flex-col items-center md:items-end gap-6">
+        <div class="flex gap-4">
+            <a class="w-10 h-10 rounded-full bg-stone-300 dark:bg-stone-800 flex items-center justify-center text-stone-600 hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+            <a class="w-10 h-10 rounded-full bg-stone-300 dark:bg-stone-800 flex items-center justify-center text-stone-600 hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+        </div>
+        <div class="flex gap-6">
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-700" href="#">Datenschutzerklärung</a>
+            <a class="font-be-vietnam-pro text-sm uppercase tracking-widest text-stone-500 hover:text-red-700" href="#">AGB</a>
+        </div>
+    </div>
+</footer>
+</body></html>
